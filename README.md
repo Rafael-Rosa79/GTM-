@@ -1,5 +1,3 @@
-# GTM-
-Proyecto de Gestor de Tarifas
 # GTM – Gestor de Tarifas Marítimas
 
 > Proyecto de diseño y desarrollo de un sistema para la gestión, validación y generación de pricing marítimo (compra, transformación y venta).
